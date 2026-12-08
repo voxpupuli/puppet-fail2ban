@@ -25,7 +25,7 @@
 ### Data types
 
 * [`Fail2ban::IP`](#Fail2ban--IP): can be a list of IP addresses, CIDR masks or DNS hosts
-* [`Fail2ban::Time`](#Fail2ban--Time): Describes time format allowed for bantime and findtime The time entries in fail2ban configuration (like findtime or bantime) can be provided 
+* [`Fail2ban::Time`](#Fail2ban--Time): Describes time format allowed for bantime and findtime The time entries in fail2ban configuration (like findtime or bantime) can be provided
 
 ### Tasks
 
@@ -740,4 +740,3 @@ The jail to operate on
 Data type: `Array[Stdlib::IP::Address]`
 
 IP addresses to unban
-
