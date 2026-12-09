@@ -4,6 +4,14 @@ All notable changes to this project will be documented in this file.
 Each new release typically also includes the latest modulesync defaults.
 These should not affect the functionality of the module.
 
+## [v7.2.0](https://github.com/voxpupuli/puppet-fail2ban/tree/v7.2.0) (2026-12-09)
+
+[Full Changelog](https://github.com/voxpupuli/puppet-fail2ban/compare/v7.1.0...v7.2.0)
+
+**Implemented enhancements:**
+
+- Update requirements to allow OpenVox 9 [\#268](https://github.com/voxpupuli/puppet-fail2ban/pull/268) ([sebastianrakel](https://github.com/sebastianrakel))
+
 ## [v7.1.0](https://github.com/voxpupuli/puppet-fail2ban/tree/v7.1.0) (2026-09-25)
 
 [Full Changelog](https://github.com/voxpupuli/puppet-fail2ban/compare/v7.0.0...v7.1.0)
